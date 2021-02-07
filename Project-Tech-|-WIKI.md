@@ -11,9 +11,14 @@ Ik ga een webapp maken waarop gebruikers matchen op basis van hun muziek. Als ge
 4. When i have a match i want to be able to interact in chat with my matches so i can get to know them better.
 5. When i want to be invisible on the app i want to be able to switch off my account (permenantly or temporarily) so i can avoid getting new matches.
 
-###Eisen lijst
+### Eisen lijst
 de functionaliteit in jobstory 3 ga ik verder uitwerken tot een eisenlijst:
 - ### Liedje toevoegen
 - ### Liedje verwijderen
 - ### Playlist Importeren
 - ### Playlist bewerken
+
+### Doelgroep
+Ik ga de app ontwerpen voor alle mensen vanaf 18 tot 50  jaar die een match willen vinden op basis van hun muziek smaak.
+
+### Eerste mockup
