@@ -22,4 +22,4 @@ de functionaliteit in jobstory 3 ga ik verder uitwerken tot een eisenlijst:
 Ik ga de app ontwerpen voor alle mensen vanaf 18 tot 50  jaar die een match willen vinden op basis van hun muziek smaak.
 
 ### Eerste mockup
-![](./WIREFRAMEConcept.png)
+![Wireframe](./WIREFRAMEConcept.png)
