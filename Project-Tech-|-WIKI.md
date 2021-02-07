@@ -3,7 +3,7 @@
 Ik ga een webapp maken waarop gebruikers matchen op basis van hun muziek. Als gebruiker kan je een playlist aanmaken en dat vol met je favoriete muziek gooien. Je matched met iemand zodra beide, èèn of meer dezelfde nummers in hun afspeellijst hebben, èn je diegene bent gepasseerd op straat. Nu is elkaar op staat tegenkomen steeds bijzonderder in deze tjid dus kan je ook zien of er mensen in je buurt dezelfde smaak hebben, tinder style. Na dat je een match met iemand hebt kun je het gesprek met elkaar aan gaan.
 
 
-###Jobstories
+### Jobstories
 
 1. When i like certain songs i want to be able to match with people of the same intrest so i can have a feeling they like my music
 2. When i pass someone with the same music in his or her playlist i want to match with that person so i can talk to them while knowing we like the same music.
